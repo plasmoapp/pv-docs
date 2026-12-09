@@ -50,20 +50,16 @@ Read: [Installing on a Proxy](/docs/server/proxy/)
 
 ## Install the Client mod
 
-You need to install a Forge or a Fabric mod from [Modrinth](https://modrinth.com/mod/plasmo-voice) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/plasmo-voice) on your client for the voice chat to work. Players without the mod are still able to join and play as usual.
+You need to install a Fabric or a NeoForge mod from [Modrinth](https://modrinth.com/mod/plasmo-voice) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/plasmo-voice) on your client for the voice chat to work. Players without the mod are still able to join and play as usual.
 
-Paper, Fabric, and Forge servers are all compatible with both Fabric and Forge clients.
-
-![](https://imgur.com/dxgaWJ2.png)
-
-*Assuming Plasmo Voice is installed on both client and the server.*
+Paper, Folia, Fabric, and NeoForge servers are all compatible with both Fabric and NeoForge clients.
 
 ## Installation
 
 1. Download a plugin or a mod from [Modrinth](https://modrinth.com/mod/plasmo-voice).
 2. Install the mod or the plugin
    - For Paper, install the plugin in `~/plugins/`.
-   - For Fabric or Forge, install the mod in `~/mods/`.
+   - For Fabric or NeoForge, install the mod in `~/mods/`.
 3. Restart the server.
 4. Join the server.
 5. Press `V` to open the voice chat menu.
@@ -74,7 +70,7 @@ If it says `Connecting...`, `Can't connect`, or `Not installed` then continue wi
 
 ## Edit the config
 
-- Config location on Fabric and Forge: `~/config/plasmovoice/config.toml`
+- Config location on Fabric and NeoForge: `~/config/plasmovoice/server/config.toml`
 - Config location on Paper: `~/plugins/PlasmoVoice/config.toml`
 
 There are two values in the config that you can try to change if Plasmo Voice doesn't work: `ip` and `port`

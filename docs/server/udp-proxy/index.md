@@ -9,7 +9,7 @@ Or *at least* the [Terminology](/docs/server/advanced/#advanced-theory) part of 
 :::
 
 Some services (like [TCPShield](https://tcpshield.com/) or [playit.gg](https://playit.gg/)) offer plans that support Plasmo Voice or other UDP applications.\
-If that’s the case, skip ahead to the [edit config section](#edit-plasmo-voice-config) and use provided IP/port in `[host.public]`.
+If that's the case, skip ahead to the [edit config section](#edit-plasmo-voice-config) and use provided IP/port in `[host.public]`.
 
 Proxies like ngrok — is the **TCP Proxy** you use to protect your main server.
 
@@ -93,4 +93,3 @@ If you only open the port you've used for `listen` this will cause problems.
 
 Make sure not to block all ports in the firewall.
 :::
-

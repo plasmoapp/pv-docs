@@ -94,9 +94,9 @@ IP and ports usually match too, but they can be different if you configured it t
 
 ### Specify the Forwarding Secret
 
-In the `~/plugins/plasmovoice` folder of the **Proxy** a file called `forwarding-secret` will appear. 
+In the Plasmo Voice folder of the **Proxy** (`~/plugins/plasmovoice` on Velocity, `~/plugins/PlasmoVoice` on BungeeCord) a file called `forwarding-secret` will appear. 
 
-Copy this file into the `~/plugins/plasmovoice/` (or `~/config/plasmovoice/server/` for Fabric/Forge/NeoForge)
+Copy this file into the `~/plugins/PlasmoVoice/` (or `~/config/plasmovoice/server/` for Fabric/NeoForge)
 folders for each of the **Servers** behind the proxy.
 
 You can change `forwarding-secret` file location using
@@ -118,5 +118,3 @@ The ports that are used by the **Server** plugin to start a **Voice Server** are
 If the **Server** and the **Proxy** are on the same **Node**, then you don't have to do anything. 
 
 If the **Server** and the **Proxy** are running on different **Nodes**, then you may want to configure your firewall in a way that the **Node** of the **Server** will only allow UDP traffic from the **Node** of the **Proxy**.
-
-

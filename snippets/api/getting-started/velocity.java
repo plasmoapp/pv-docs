@@ -4,6 +4,7 @@ import su.plo.voice.api.proxy.PlasmoVoiceProxy;
 
 import com.velocitypowered.api.event.Subscribe;
 import com.velocitypowered.api.event.proxy.ProxyInitializeEvent;
+import com.velocitypowered.api.plugin.Dependency;
 import com.velocitypowered.api.plugin.Plugin;
 
 @Plugin(

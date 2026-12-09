@@ -34,7 +34,7 @@ Only works on Paper and its forks.
 
 ## Mod
 
-Only works on modded environments (Fabric/Forge/NeoForge).
+Only works on modded environments (Fabric/NeoForge).
 
 <AddonList type="mod" />
 

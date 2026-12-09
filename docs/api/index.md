@@ -7,9 +7,9 @@ outline: deep
 ## Setting up dependency
 
 There are four different API modules:
-- `server` — for server addons (Fabric/Forge/Spigot)
+- `server` — for server addons (Paper/Fabric/NeoForge/Minestom)
 - `proxy` — for proxy addons (BungeeCord/Velocity)
-- `client` — for client addons (Fabric/Forge)
+- `client` — for client addons (Fabric/NeoForge)
 - `server-common` — for universal addons, shared module for server and proxy
 
 Most of the examples below use the server module.
@@ -64,7 +64,7 @@ You can also use platform modules to view sources of the Plasmo Voice in your ID
 They also contain some Kotlin extensions. Extensions can be found at `su.plo.voice.$PLATFORM.extension`.
 
 Available modules:
-- `su.plo.voice.server:paper` — Spigot/Paper/etc
+- `su.plo.voice.server:paper` — Paper
 - `su.plo.voice.proxy:bungee` — BungeeCord
 - `su.plo.voice.proxy:velocity` — Velocity
 - `su.plo.voice:protocol` — Module with TCP/UDP packets used in Plasmo Voice
@@ -95,7 +95,7 @@ After creating an addon, you need to [load it](#loading-addon).
 ## Loading an addon
 On different platforms, you need to load it different ways. See below how to do it on the platform you're using.
 
-### Spigot
+### Paper
 Add `PlasmoVoice` to your `plugin.yml` dependencies:
 ::: code-group
 ```yaml [plugin.yml]
@@ -105,7 +105,7 @@ depend:
 ```
 :::
 
-To load a Plasmo Voice addon in Spigot/Paper, you need to load it via server addons loader in JavaPlugin's `onLoad`:
+To load a Plasmo Voice addon in Paper, you need to load it via server addons loader in JavaPlugin's `onLoad`:
 ::: code-group
 <<< @/snippets/api/getting-started/bukkit.java [java]
 
@@ -131,24 +131,25 @@ To load a Plasmo Voice addon in Fabric, you need to load it via server addons lo
 <<< @/snippets/api/getting-started/fabric.kt{kotlin} [kotlin]
 :::
 
-### Forge
-Add `plasmovoice` to your `mods.toml` dependencies:
+### NeoForge
+Add `plasmovoice` to your `neoforge.mods.toml` dependencies:
 ::: code-group
-```toml [mods.toml]
+```toml [neoforge.mods.toml]
 # ...
-[[dependencies.forgemod]]
+[[dependencies.neoforgemod]]
 modId = "plasmovoice"
+type = "required"
 versionRange = "[${version},)"
 ordering = "AFTER"
-mandatory = true
+side = "BOTH"
 ```
 :::
 
-To load a Plasmo Voice addon in Forge, you need to load it via the server addons loader in mod class constructor:
+To load a Plasmo Voice addon in NeoForge, you need to load it via the server addons loader in mod class constructor:
 ::: code-group
-<<< @/snippets/api/getting-started/forge.java [java]
+<<< @/snippets/api/getting-started/neoforge.java [java]
 
-<<< @/snippets/api/getting-started/forge.kt{kotlin} [kotlin]
+<<< @/snippets/api/getting-started/neoforge.kt{kotlin} [kotlin]
 :::
 
 ### BungeeCord

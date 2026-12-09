@@ -26,4 +26,4 @@ If you are still hitting this on 2.1.9 or later, please open an issue on [GitHub
 
 To enable debug on the client, open Mod Menu -> Plasmo Voice -> Config, or edit `<minecraft folder>/config/plasmovoice/client.toml` and set `debug = true`.
 
-To enable debug on the server, edit `plugins/PlasmoVoice/config.toml` (or `config/plasmovoice/server.toml` on Fabric/Forge) and set `debug = true`.
+To enable debug on the server, edit `plugins/PlasmoVoice/config.toml` (or `config/plasmovoice/server/config.toml` on Fabric/NeoForge) and set `debug = true`.

@@ -4,7 +4,7 @@
 
 Client add-ons add new features to the client. You don't need to install client add-ons on the server.
 
-A single file supports both Forge and Fabric.
+A single file supports both Fabric and NeoForge.
 
 ::: info Installation
 Add the add-on into the `~/mods` folder.
@@ -16,15 +16,15 @@ Add-ons marked as universal are server-side only.
 
 You only need to install it on the server and the feature will work for all the players with Plasmo Voice.
 
-*All* universal add-ons work on Spigot, Fabric and Forge.
+*All* universal add-ons work on Paper, Fabric and NeoForge.
 
 *Some* can be also installed as Bungee or Velocity plugins.
 
-::: info On Fabric or Forge
+::: info On Fabric or NeoForge
 Add the add-on into the `~/mods` folder.
 :::
 
-::: info On Spigot, Bungee or Velocity
+::: info On Paper, Bungee or Velocity
 Add the add-on into the `~/plugins` folder.
 :::
 
@@ -36,5 +36,4 @@ Add-ons not marked as universal or client may work differently.
 
 For example, they can be exclusive to a certain platform, or have different files of a different platform.
 
-Read the add-on description to figure out how to install it and what platforms are supported. 
-
+Read the add-on description to figure out how to install it and what platforms are supported.

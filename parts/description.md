@@ -1,14 +1,10 @@
 ## Available for all popular platforms
 
-Paper, Folia, Fabric, Forge, and NeoForge servers are fully compatible with both Fabric and Forge clients.
+Paper, Folia, Fabric, and NeoForge servers are fully compatible with both Fabric and NeoForge clients.
 
-To use voice chat, players must install the client-side mod for **Fabric**, **Forge** or **NeoForge**.
+To use voice chat, players must install the client-side mod for **Fabric** or **NeoForge**.
 Players without the mod can still join the server and play as usual – they just won't have access to voice chat
 features.
-
-![](/landing/compatability-chart.png)
-
-*Assuming Plasmo Voice is installed on both client and the server.*
 
 ## Features
 
@@ -30,6 +26,8 @@ features.
 - OpenAL sound engine with great 3D positioning
 - Stereo audio sources
 - Smooth volume transitions
+- HRTF for more accurate 3D positioning
+- Voice recording in Replay Mod and Flashback with [pv-addon-replaymod](https://modrinth.com/mod/pv-addon-replaymod) and [pv-addon-flashback](https://modrinth.com/mod/pv-addon-flashback)
 
 **Immersion & Realism**
 
@@ -42,6 +40,7 @@ features.
 - Adjustable voice chat distance
 - Choose between Push to Talk or Voice Activation
 - Hold **RMB** while looking at a player and use the scroll wheel to adjust their volume
+- Voice distance visualization
 
 **Devices & UI**
 
@@ -49,11 +48,12 @@ features.
 - Configurable GUI icon positions
 - Toggle player icon visibility
 - Discord-like in-game overlay
+- Microphone works on macOS with the official Minecraft launcher
 
 ![](/landing/keybindings.png)
 
-Check out voice settings by pressing `V`. *Make sure you have the right devices selected and your microphone is
-working.*
+Check out voice settings by pressing `V`.
+*Make sure you have the right devices selected and your microphone is working.*
 
 ## Server features
 
@@ -61,6 +61,7 @@ working.*
 
 - Opus codec for low bandwidth usage and high audio quality
 - Configurable voice distance
+- Scales across CPU cores on Linux for large servers (optional `SO_REUSEPORT`)
 
 **Moderation & Control**
 
@@ -68,16 +69,17 @@ working.*
 - Option to kick players without the client mod installed
 - Permissions support
 - Vanish support
+- Hide icons above players' heads server-wide (e.g. speaking or "mod not installed" icon)
 
 **Compatibility & Networking**
 
 - Works in singleplayer and Open to LAN
-- BungeeCord and Velocity support
+- BungeeCord and Velocity support with addons that work across servers (e.g. cross-server [groups](https://modrinth.com/mod/pv-addon-groups))
 
 **Integration & Extensibility**
 
 - PlaceholderAPI support
-- Advanced API
+- [Advanced API](/docs/api/)
 
 **Security**
 
@@ -85,7 +87,7 @@ working.*
 
 ## Server-side add-ons
 
-Universal add-ons work on Fabric, Forge, NeoForge and Paper.
+Universal add-ons work on Fabric, NeoForge and Paper.
 
 *Also read: [Types of Add-ons](https://plasmovoice.com/docs/addons/types).*
 

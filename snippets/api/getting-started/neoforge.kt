@@ -1,11 +1,11 @@
-package com.plasmovoice.forgemod
+package com.plasmovoice.neoforgemod
 
 import su.plo.voice.api.server.PlasmoVoiceServer
 
-import net.minecraftforge.fml.common.Mod
+import net.neoforged.fml.common.Mod
 
-@Mod("forgemod")
-class ForgeMod {
+@Mod("neoforgemod")
+class NeoForgeMod {
 
     // Addon class annotated with @Addon.
     private val addon = TestAddon()
